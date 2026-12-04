@@ -389,7 +389,7 @@ name = "WorldMapEventCheck"
 address = 0x822A9C5C
 jump_address_on_true = 0x822A9C60
 
-# Carbon-Style Race Progress (runtime/game/fixes.cpp): the
+# Percent Complete in 1-Lap Races (runtime/game/fixes.cpp): the
 # race progress text (sub_8229FDD8) at the LAP x/y branch.
 [[midasm_hook]]
 name = "RaceProgressLapText"
